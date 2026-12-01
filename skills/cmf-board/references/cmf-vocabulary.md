@@ -1,6 +1,6 @@
 # CMF vocabulary
 
-Precise words make better boards and better renders. Name each material with its process, finish and colour, for example "bead-blasted anodised aluminium, warm silver" rather than "metal".
+Precise words make better boards and clearer briefs for suppliers. Name each material with its process, finish and colour, for example "bead-blasted anodised aluminium, warm silver" rather than "metal".
 
 ## Materials
 

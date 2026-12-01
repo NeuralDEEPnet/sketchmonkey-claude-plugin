@@ -1,7 +1,7 @@
 {
   "name": "sketchmonkey",
-  "version": "1.2.6",
-  "description": "Your industrial, transport, packaging and spatial design studio inside Claude. Take a product, vehicle, pack, space, photo or idea from brief to launch: design directions, concept renders and vehicle view sets, packaging and unboxing, retail stands and showrooms, studio design reviews, colour-material-finish boards, engineering handoff briefs, studio-quality product shots, product-faithful photo edits, launch campaigns and 360° videos, rendered through your SketchMonkey account.",
+  "version": "1.3.0",
+  "description": "Your product design studio inside Claude for art direction, brand and launch. Take a product idea from brief to launch: five design directions, studio design reviews, colour-material-finish boards, engineering handoff briefs, brand rules and editable launch layouts, saved in your SketchMonkey account.",
   "author": {
     "name": "Neural Deep Network Ltd",
     "email": "3d@neuraldeep.net",
@@ -11,21 +11,15 @@
   "repository": "https://github.com/NeuralDEEPnet/sketchmonkey-claude-plugin",
   "license": "MIT",
   "keywords": [
-    "product-photography",
     "product-design",
     "industrial-design",
     "cmf",
-    "concept-art",
+    "art-direction",
+    "brand-guidelines",
     "marketing-campaign",
-    "product-video",
-    "ecommerce",
-    "transport-design",
-    "automotive-design",
     "design-review",
     "design-handoff",
-    "packaging-design",
-    "retail-design",
-    "interior-design"
+    "typography"
   ],
   "icon": "./assets/icon.png",
   "privacyPolicyUrl": "https://www.sketchmonkey.design/privacy"

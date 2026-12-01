@@ -7,7 +7,7 @@ description: Saves a brand's colours, tone of voice and banned styles to a Sketc
 
 Capture a brand once so every direction and layout stays on-brand, then help people pick the best words and type.
 
-**Essentials:** short replies with results first, plain words, one question at most, honest results with every link copied exactly as returned, and two or three next steps at the end. Nothing here uses render allowance. The full house rules are in the `studio` skill.
+**Essentials:** short replies with results first, plain words, one question at most, honest results only, and two or three next steps at the end. The full house rules are in the `studio` skill.
 
 ## Step 1: Gather the brand
 
@@ -43,4 +43,4 @@ When the person picks an option: `inspect_artboard`, then `edit_artboard` with o
 
 ## Boundaries
 
-Saved brand rules guide directions and help check copy; they don't guarantee every generated image follows them. Don't invent brand assets, trademarks or claims.
+Saved brand rules guide directions and layouts and help check copy; they don't guarantee every suggestion follows them. Don't invent brand assets, trademarks or claims.
