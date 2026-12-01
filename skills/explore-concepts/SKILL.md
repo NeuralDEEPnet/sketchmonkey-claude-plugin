@@ -1,21 +1,21 @@
 ---
 name: explore-concepts
-description: Explores new product ideas through SketchMonkey's five design lenses (Ren, Maya, Kai, Zola, Nova) and renders the favourite directions as concept images. Use whenever someone asks for design directions, concepts or ideas for a physical product, even if they don't mention SketchMonkey, for example 'design a desk lamp', 'explore five design directions for a smart speaker', 'what could my water bottle look like', 'concept sketches for a kettle' or 'render it in the Nova style'.
+description: Explores new product ideas through SketchMonkey's five design lenses (Ren, Maya, Kai, Zola, Nova) and turns the favourite into a clear design direction with form language, materials and palette. Use whenever someone asks for design directions, concepts or ideas for a physical product, even if they don't mention SketchMonkey, for example 'design a desk lamp', 'explore five design directions for a smart speaker', 'what could my water bottle look like', 'concept ideas for a kettle' or 'what would it look like in the Nova style'.
 ---
 
 # Explore concepts
 
-Help people see what their product idea could become, compare directions side by side, and render the ones they love.
+Help people see what their product idea could become, compare five directions side by side, and shape the one they love into a direction they can build on.
 
-**Essentials:** short replies with results first, plain words, one question at most, honest results with every link copied exactly as returned, and two or three next steps at the end. Exploring directions is free; each concept render uses one image render, so confirm before more than four. The full house rules are in the `studio` skill.
+**Essentials:** short replies with results first, plain words, one question at most, honest results only, and two or three next steps at the end. The full house rules are in the `studio` skill.
 
 ## Step 1: Sharpen the brief
 
 A good brief covers what the product does, rough size, materials or constraints that are fixed, who it's for and the feeling it should give. If one of these is missing and matters, ask one question; otherwise assume and say so. Treat anything the person stated as fixed (for example "recycled aluminium") as a constraint for every direction.
 
-## Step 2: Show five directions (free)
+## Step 2: Show five directions
 
-Call `generate_directions` with the `brief`. Nothing is saved and no allowance is used. If the work already lives in a project, also pass its `projectId`; any saved brand rules then shape the directions.
+Call `generate_directions` with the `brief`. Nothing is saved. If the work already lives in a project, also pass its `projectId`; any saved brand rules then shape the directions.
 
 Present a compact board, one block per lens, in plain words:
 
@@ -27,42 +27,34 @@ Present a compact board, one block per lens, in plain words:
 Guidelines:
 - Describe each lens by its look and feeling; keep its name as a label.
 - Rewrite the tool's titles and headlines in your own words. They are generated mechanically and often repeat the brief.
-- If a lens suggests materials that contradict the brief (for example bronze or titanium for an aluminium product), present it as an alternative take and keep the person's materials in the render unless they choose otherwise.
-- End by asking which to render: one favourite, a shortlist, or all five (five renders).
+- If a lens suggests materials that contradict the brief (for example bronze or titanium for an aluminium product), present it as an alternative take and keep the person's materials unless they choose otherwise.
+- End by asking which direction to develop: one favourite, or a mix ("Ren's precision with Maya's soft grip").
 
-The lens profiles in `${CLAUDE_SKILL_DIR}/references/lenses.md` (the `references` folder next to this file) help you describe, mix and render each lens well.
+The lens profiles in `${CLAUDE_SKILL_DIR}/references/lenses.md` (the `references` folder next to this file) help you describe and mix each lens well.
 
-## Step 3: Render the chosen directions
+## Step 3: Develop the chosen direction
 
-For each chosen lens, write the prompt yourself:
+Write the chosen direction out as a one-screen design direction:
 
-> Concept render of **[product and purpose]**, **[fixed constraints]**. Design language: **[the lens's form language]**. Materials and finish: **[the person's materials, plus the lens's materials as accents where they fit]**. Colour palette: **[the direction's palette names and hex values]**. **[the direction's lighting]**. Three-quarter view, product fills about 60% of the frame, clean studio background. Photorealistic concept render, no text, no logos.
+- **Idea:** one sentence on what makes it different.
+- **Form language:** the main shapes, edges and proportions ("one continuous shoulder line, 3 mm radii throughout, base about a quarter of the height").
+- **Materials and finishes:** part by part, the person's fixed materials first.
+- **Palette:** the direction's colours with names and hex values, and which part each goes on.
+- **Details that carry it:** two or three, such as a knurled dial or a visible fastener.
+- **What to avoid:** one or two things that would break the direction.
 
-Call `render_concept` with:
-- `prompt`: the prompt above.
-- `preset`: the lens ID (`ren`, `maya`, `kai`, `zola` or `nova`). The preset adds its own style words at render time: `nova` deliberately adds glitch-art and surreal effects, and `maya` asks for product UI/UX detail, which can add screen-like artefacts such as QR codes on physical products. If the person wants the clean look of the Nova or Maya direction rather than that render style, use `preset: "ren"` (or `"kai"`), describe the direction's design language in the prompt, and say that you did.
-- `autoEnhance: false`, because the prompt is complete.
-- `aspectRatio`: `1:1` for most objects, `16:9` for vehicles and wide products, `3:4` for tall products. For `1:1`, also write "square 1:1 format" in the prompt; the server only adds ratio wording for non-square images.
+Give a short design critique: what's strongest, and one thing to watch as it develops. Keep it concept-level; don't claim manufacturability or engineering validation.
 
-Quick alternative when the person just wants a fast look: send their plain brief with the lens `preset` and leave `autoEnhance` on. Never send text from `enhance_prompt` with `autoEnhance` on; that enhances it twice.
-
-Start all chosen renders first, then poll each `jobId` with `get_job`, about every 15 seconds.
-
-## Step 4: Review and present
-
-Look at every finished image. Present them side by side as a contact sheet with the lens, a one-line description and `[Open full-size image](imageUrl)`. Then give a short design critique for each: what works in the form, materials and details, and one thing to refine. Keep it concept-level; don't claim manufacturability or engineering validation.
-
-## Step 5: Keep going
+## Step 4: Keep going
 
 Offer the next steps that fit:
-- Refine the favourite: a different colourway, a material swap, another angle or a detail close-up.
-- Mix lenses ("Ren's precision with Maya's soft grip"), written into a new prompt.
+- Refine it: a different palette, a material swap, or a mix with another lens.
 - Build a colour, material and finish board (`cmf-board`).
-- Make polished product shots of the chosen concept (`product-shots`).
-- Launch posters and social layouts (`campaign`), or a 360° spin (`turnaround-video`).
+- Launch posters and social layouts on the direction's palette (`campaign`).
+- A design-intent brief for engineering (`engineering-handoff`).
 
-Save work only when the person wants to keep it or continue into a board or campaign. Then call `create_project` with a short `name` and the `brief`, and use the returned `projectId` from then on.
+Save work only when the person wants to keep it or continue into a board or campaign. Then call `create_project` with a short `name` and the `brief`, use the returned `projectId` from then on, and call `select_direction` with the chosen `directionId`.
 
 ## Boundaries
 
-Concepts are design proposals, not certified CAD, engineering analysis or manufacturing approval. Use only IDs and image links that SketchMonkey returned for this account.
+Directions are design proposals, not certified CAD, engineering analysis or manufacturing approval. Use only IDs that SketchMonkey returned for this account.
