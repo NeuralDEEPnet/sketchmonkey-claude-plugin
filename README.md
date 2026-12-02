@@ -1,6 +1,6 @@
 # SketchMonkey Design Studio for Claude
 
-![SketchMonkey](assets/icon.png)
+![SketchMonkey](.claude-plugin/icon.png)
 
 SketchMonkey Design Studio brings a product design studio's art direction into Claude. Describe a product or start from an idea, and Claude works with your SketchMonkey account to take it from brief to launch: explore five design directions, review designs like a studio lead, build colour-material-finish boards, prepare design-intent briefs for engineering, save your brand rules and lay out editable launch campaigns. Everything is guided in plain language, so you don't need design software or design training.
 
