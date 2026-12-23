@@ -1,0 +1,47 @@
+name: Publish to MCP Registry
+
+# Publishes NDN server.json files to registry.modelcontextprotocol.io via GitHub OIDC
+# (namespace io.github.NeuralDEEPnet/*). VS Code, PulseMCP and other clients mirror the registry.
+# Bump "version" in a server.json before each publish: a version can only be published once.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [server.json, "registry/**/server.json"]
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        file: [server.json, registry/aibeing/server.json]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Skip if this version is already in the registry
+        id: check
+        run: |
+          NAME=$(jq -r .name "${{ matrix.file }}"); VERSION=$(jq -r .version "${{ matrix.file }}")
+          if curl -fsS -o /dev/null "https://registry.modelcontextprotocol.io/v0/servers/$(jq -rn --arg n "$NAME" '$n|@uri')/versions/${VERSION}"; then
+            echo "$NAME@$VERSION is already published; bump version to publish again." >> "$GITHUB_STEP_SUMMARY"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Install mcp-publisher
+        if: steps.check.outputs.skip != 'true'
+        run: curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/download/v1.8.1/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+      - name: Check the live endpoint lists tools
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          curl -fsS -X POST "$(jq -r '.remotes[0].url' "${{ matrix.file }}")" \
+            -H 'content-type: application/json' -H 'accept: application/json, text/event-stream' \
+            -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | grep -q '"tools"'
+      - if: steps.check.outputs.skip != 'true'
+        run: ./mcp-publisher validate "${{ matrix.file }}"
+      - if: steps.check.outputs.skip != 'true'
+        run: ./mcp-publisher login github-oidc
+      - if: steps.check.outputs.skip != 'true'
+        run: ./mcp-publisher publish "${{ matrix.file }}"
