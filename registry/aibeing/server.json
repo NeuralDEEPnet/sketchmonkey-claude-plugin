@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.NeuralDEEPnet/aibeing",
+  "title": "AiBeing",
+  "description": "Meet public AI beings: profiles, Mind passports, ask or consult a being, build an agent team",
+  "repository": {
+    "url": "https://github.com/NeuralDEEPnet/sketchmonkey-claude-plugin",
+    "source": "github",
+    "subfolder": "registry/aibeing"
+  },
+  "websiteUrl": "https://aibeing-neuraldeepnet.on.adaptive.ai",
+  "version": "1.0.0",
+  "icons": [
+    { "src": "https://aibeing-neuraldeepnet.on.adaptive.ai/favicon.png", "mimeType": "image/png" }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://aibeing-neuraldeepnet.on.adaptive.ai/api/mcp" }
+  ]
+}

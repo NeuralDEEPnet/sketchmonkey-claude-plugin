@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.NeuralDEEPnet/sketchmonkey",
+  "title": "SketchMonkey Design Studio",
+  "description": "Product design studio for AI agents: design directions, CMF boards, brand kits and launch campaigns",
+  "repository": {
+    "url": "https://github.com/NeuralDEEPnet/sketchmonkey-claude-plugin",
+    "source": "github"
+  },
+  "websiteUrl": "https://sketchmonkey-neuraldeepnet.on.adaptive.ai",
+  "version": "1.0.0",
+  "icons": [
+    { "src": "https://sketchmonkey-neuraldeepnet.on.adaptive.ai/favicon.png", "mimeType": "image/png" }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://sketchmonkey-neuraldeepnet.on.adaptive.ai/api/mcp/studio" }
+  ]
+}

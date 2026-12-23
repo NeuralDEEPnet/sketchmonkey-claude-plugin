@@ -34,6 +34,15 @@ You don't have to type the commands. Ask in your own words and Claude picks the 
 
 You need a SketchMonkey account; sign up at [sketchmonkey.design](https://www.sketchmonkey.design).
 
+
+## Use SketchMonkey in Cursor and VS Code
+
+The same SketchMonkey connector works in other MCP apps. Select a button to add it, then sign in when the app asks.
+
+[![Add to Cursor](https://img.shields.io/badge/Add_to-Cursor-000000?logo=cursor&logoColor=white)](https://cursor.com/en/install-mcp?name=sketchmonkey&config=eyJ1cmwiOiAiaHR0cHM6Ly9za2V0Y2htb25rZXktbmV1cmFsZGVlcG5ldC5vbi5hZGFwdGl2ZS5haS9hcGkvbWNwL3N0dWRpbyJ9) [![Add to VS Code](https://img.shields.io/badge/Add_to-VS_Code-007ACC?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=sketchmonkey&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//sketchmonkey-neuraldeepnet.on.adaptive.ai/api/mcp/studio%22%7D)
+
+Server address for any other MCP app: `https://sketchmonkey-neuraldeepnet.on.adaptive.ai/api/mcp/studio`
+
 ## Good to know
 
 - **Words, palettes and layouts.** This plugin works with design directions, colour-material-finish tables, brand rules and typographic campaign layouts. It doesn't create images or videos.
