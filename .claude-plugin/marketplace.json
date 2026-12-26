@@ -10,8 +10,8 @@
     {
       "name": "sketchmonkey",
       "source": "./",
-      "description": "SketchMonkey Design Studio: product design from brief to launch, with five design directions, design reviews, CMF boards, engineering handoff briefs, brand rules and editable launch layouts, saved in your SketchMonkey account.",
-      "version": "1.3.1",
+      "description": "Guide product design through proportions, style, part-specific colour-material-finish choices, studio critiques, brand rules and editable launch layouts. Continue hands-on sketching and presentation in SketchMonkey One Studio on the web.",
+      "version": "1.4.0",
       "author": {
         "name": "Neural Deep Network Ltd"
       },

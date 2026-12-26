@@ -2,7 +2,13 @@
 
 ![SketchMonkey](.claude-plugin/icon.png)
 
-SketchMonkey Design Studio brings a product design studio's art direction into Claude. Describe a product or start from an idea, and Claude works with your SketchMonkey account to take it from brief to launch: explore five design directions, review designs like a studio lead, build colour-material-finish boards, prepare design-intent briefs for engineering, save your brand rules and lay out editable launch campaigns. Everything is guided in plain language, so you don't need design software or design training.
+SketchMonkey Design Studio 1.4.0 brings guided product design into Claude. Describe a product or start from an idea, and Claude works with your SketchMonkey account to take it from brief to launch: explore five design directions, review designs like a studio lead, build colour-material-finish boards, prepare design-intent briefs for engineering, save your brand rules and lay out editable launch campaigns. Everything is guided in plain language, so you don't need design software or design training.
+
+## After the studio overhaul
+
+Choose Industry Pro, Casual Explorer or Adapt as we go when guidance helps. Start with fixed constraints and proportions, then style, part-specific CMF and details. Use `/sketchmonkey:one-studio` to continue hands-on sketching, reshaping and presentation in [One Studio](https://www.sketchmonkey.design/studio). The browser-local sheet is separate from your connected account projects. Its picture export is not CAD.
+
+This edition keeps the existing 10-tool Studio connector for directions, brand rules and layouts. Website drawing controls, cloud image/video generation and the separate Sketch Pad are not silently added to that connection.
 
 ## What you can do
 

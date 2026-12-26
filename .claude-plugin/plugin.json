@@ -1,8 +1,8 @@
 {
   "name": "sketchmonkey",
   "displayName": "SketchMonkey Design Studio",
-  "version": "1.3.1",
-  "description": "Your product design studio inside Claude for art direction, brand and launch. Take a product idea from brief to launch: five design directions, studio design reviews, colour-material-finish boards, engineering handoff briefs, brand rules and editable launch layouts, saved in your SketchMonkey account.",
+  "version": "1.4.0",
+  "description": "Guide product design through proportions, style, part-specific colour-material-finish choices, studio critiques, brand rules and editable launch layouts. Continue hands-on sketching and presentation in SketchMonkey One Studio on the web.",
   "author": {
     "name": "Neural Deep Network Ltd",
     "email": "3d@neuraldeep.net",
@@ -20,7 +20,10 @@
     "marketing-campaign",
     "design-review",
     "design-handoff",
-    "typography"
+    "typography",
+    "sketching",
+    "proportions",
+    "one-studio"
   ],
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.sketchmonkey.design/privacy"
