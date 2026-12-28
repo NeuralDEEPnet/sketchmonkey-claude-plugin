@@ -2,13 +2,13 @@
 
 ![SketchMonkey](.claude-plugin/icon.png)
 
-SketchMonkey Design Studio 1.4.0 brings guided product design into Claude. Describe a product or start from an idea, and Claude works with your SketchMonkey account to take it from brief to launch: explore five design directions, review designs like a studio lead, build colour-material-finish boards, prepare design-intent briefs for engineering, save your brand rules and lay out editable launch campaigns. Everything is guided in plain language, so you don't need design software or design training.
+SketchMonkey Design Studio 1.5.0 brings guided product design into Claude. Describe a product or start from an idea, and Claude works with your SketchMonkey account to take it from brief to launch: explore five design directions, review designs like a studio lead, build colour-material-finish boards, prepare design-intent briefs for engineering, save your brand rules and lay out editable launch campaigns. Everything is guided in plain language, so you don't need design software or design training.
 
 ## After the studio overhaul
 
 Choose Industry Pro, Casual Explorer or Adapt as we go when guidance helps. Start with fixed constraints and proportions, then style, part-specific CMF and details. Use `/sketchmonkey:one-studio` to continue hands-on sketching, reshaping and presentation in [One Studio](https://www.sketchmonkey.design/studio). The browser-local sheet is separate from your connected account projects. Its picture export is not CAD.
 
-This edition keeps the existing 10-tool Studio connector for directions, brand rules and layouts. Website drawing controls, cloud image/video generation and the separate Sketch Pad are not silently added to that connection.
+The connector has 10 tools for design directions, brand rules and editable layouts. Drawing happens on the website, run by you.
 
 ## What you can do
 
@@ -40,14 +40,6 @@ You don't have to type the commands. Ask in your own words and Claude picks the 
 
 You need a SketchMonkey account; sign up at [sketchmonkey.design](https://www.sketchmonkey.design).
 
-
-## Use SketchMonkey in Cursor and VS Code
-
-The same SketchMonkey connector works in other MCP apps. Select a button to add it, then sign in when the app asks.
-
-[![Add to Cursor](https://img.shields.io/badge/Add_to-Cursor-000000?logo=cursor&logoColor=white)](https://cursor.com/en/install-mcp?name=sketchmonkey&config=eyJ1cmwiOiAiaHR0cHM6Ly9za2V0Y2htb25rZXktbmV1cmFsZGVlcG5ldC5vbi5hZGFwdGl2ZS5haS9hcGkvbWNwL3N0dWRpbyJ9) [![Add to VS Code](https://img.shields.io/badge/Add_to-VS_Code-007ACC?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=sketchmonkey&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//sketchmonkey-neuraldeepnet.on.adaptive.ai/api/mcp/studio%22%7D)
-
-Server address for any other MCP app: `https://sketchmonkey-neuraldeepnet.on.adaptive.ai/api/mcp/studio`
 
 ## Good to know
 
