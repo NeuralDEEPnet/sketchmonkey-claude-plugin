@@ -10,8 +10,8 @@
     {
       "name": "sketchmonkey",
       "source": "./",
-      "description": "Guide product design through proportions, style, part-specific colour-material-finish choices, studio critiques, brand rules and editable launch layouts. Continue hands-on sketching and presentation in SketchMonkey One Studio on the web.",
-      "version": "1.5.1",
+      "description": "Turn your line work into studio design sketches: draw or drop a line drawing in the chat and get it back with marker, pencil, dark studio or blueprint finishes, keeping your silhouette and proportions.",
+      "version": "2.0.0",
       "author": {
         "name": "Neural Deep Network Ltd"
       },

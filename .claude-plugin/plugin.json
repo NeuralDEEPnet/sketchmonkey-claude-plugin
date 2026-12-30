@@ -1,8 +1,8 @@
 {
   "name": "sketchmonkey",
   "displayName": "SketchMonkey Design Studio",
-  "version": "1.5.1",
-  "description": "Guide product design through proportions, style, part-specific colour-material-finish choices, studio critiques, brand rules and editable launch layouts. Continue hands-on sketching and presentation in SketchMonkey One Studio on the web.",
+  "version": "2.0.0",
+  "description": "Turn your line work into studio design sketches: draw or drop a line drawing in the chat and get it back with marker, pencil, dark studio or blueprint finishes, keeping your silhouette and proportions.",
   "author": {
     "name": "Neural Deep Network Ltd",
     "email": "3d@neuraldeep.net",
@@ -12,18 +12,11 @@
   "repository": "https://github.com/NeuralDEEPnet/sketchmonkey-claude-plugin",
   "license": "MIT",
   "keywords": [
-    "product-design",
+    "sketch",
+    "line-art",
+    "design-sketching",
     "industrial-design",
-    "cmf",
-    "art-direction",
-    "brand-guidelines",
-    "marketing-campaign",
-    "design-review",
-    "design-handoff",
-    "typography",
-    "sketching",
-    "proportions",
-    "one-studio"
+    "rendering"
   ],
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.sketchmonkey.design/privacy"

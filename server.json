@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.NeuralDEEPnet/sketchmonkey",
   "title": "SketchMonkey Design Studio",
-  "description": "Guided product proportions, CMF, design reviews, brand rules and editable launch layouts",
+  "description": "Turn line drawings into studio design sketches",
   "repository": {
     "url": "https://github.com/NeuralDEEPnet/sketchmonkey-claude-plugin",
     "source": "github"
   },
   "websiteUrl": "https://sketchmonkey-neuraldeepnet.on.adaptive.ai",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "icons": [
     {
       "src": "https://sketchmonkey-neuraldeepnet.on.adaptive.ai/favicon.png",
@@ -18,7 +18,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://sketchmonkey-neuraldeepnet.on.adaptive.ai/api/mcp/studio"
+      "url": "https://sketchmonkey-neuraldeepnet.on.adaptive.ai/api/mcp/sketch"
     }
   ]
 }

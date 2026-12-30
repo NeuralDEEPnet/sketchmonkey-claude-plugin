@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "sketchmonkey-studio": {
+    "sketchmonkey-sketch": {
       "type": "http",
-      "url": "https://sketchmonkey-neuraldeepnet.on.adaptive.ai/api/mcp/studio"
+      "url": "https://sketchmonkey-neuraldeepnet.on.adaptive.ai/api/mcp/sketch"
     }
   }
 }
