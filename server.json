@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.NeuralDEEPnet/sketchmonkey",
-  "title": "SketchMonkey Studio Sketch",
+  "title": "SketchMonkey Design Studio",
   "description": "Turn line drawings into studio design sketches",
   "repository": {
     "url": "https://github.com/NeuralDEEPnet/sketchmonkey-claude-plugin",

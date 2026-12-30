@@ -1,4 +1,4 @@
-# SketchMonkey Studio Sketch for Claude
+# SketchMonkey Design Studio for Claude
 
 ![SketchMonkey](.claude-plugin/icon.png)
 
@@ -14,8 +14,8 @@ Turn line work into studio design sketches inside Claude. Draw in the chat or dr
 
 ## Get started
 
-1. Add **SketchMonkey Studio Sketch** from the plugin directory (**Customize → Plugins** in the Claude app).
-2. Open the plugin's **Connectors** tab and select **Connect**.
+1. Add **SketchMonkey Design Studio** from the plugin directory (**Customize → Plugins** in the Claude app).
+2. Open the plugin's **Connectors** tab and select **Connect**. The free allowance needs no sign-in.
 3. Say "open the sketch pad".
 
 A picture attached to the chat cannot be passed to the connector, so add your drawing through the sketch pad.
